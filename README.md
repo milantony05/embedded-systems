@@ -11,8 +11,8 @@
 
 <br/>
 
-![Explorer 16/32 Development Board](<img width="2169" height="1662" alt="Explorer16_32_DevelopmentBoard_Image" src="https://github.com/user-attachments/assets/387ccda0-bff0-461b-a170-3fe8d200ec9e" />)
-
+![Explorer 16/32 Development Board]
+<img width="2169" height="1662" alt="Explorer16_32_DevelopmentBoard_Image" src="https://github.com/user-attachments/assets/20ff8b40-96ce-4c5c-b34d-8101f37b1d24" />
 </div>
 
 ---
