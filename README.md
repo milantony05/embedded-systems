@@ -6,13 +6,11 @@
 [![IDE](https://img.shields.io/badge/IDE-MPLAB%20X-red?style=for-the-badge&logo=microchip)](https://www.microchip.com/en-us/tools-resources/develop/mplab-x-ide)
 [![Compiler](https://img.shields.io/badge/Compiler-XC16-orange?style=for-the-badge&logo=microchip)](https://www.microchip.com/en-us/tools-resources/develop/mplab-xc-compilers)
 [![MCU](https://img.shields.io/badge/MCU-dsPIC33EP512GM710-green?style=for-the-badge)](https://www.microchip.com/en-us/product/dsPIC33EP512GM710)
-[![License](https://img.shields.io/badge/License-Apache%202.0-lightgrey?style=for-the-badge)](https://www.apache.org/licenses/LICENSE-2.0)
-[![Internship](https://img.shields.io/badge/Internship-ERAM%20Power%20Electronics-purple?style=for-the-badge)](https://github.com)
 
 <br/>
 
-![Explorer 16/32 Development Board]
-<img width="2169" height="1662" alt="Explorer16_32_DevelopmentBoard_Image" src="https://github.com/user-attachments/assets/20ff8b40-96ce-4c5c-b34d-8101f37b1d24" />
+<img width="512" height="392" alt="Explorer 1632" src="https://github.com/user-attachments/assets/622049fc-eedd-45ec-921a-33b704c45861" />
+
 </div>
 
 ---
