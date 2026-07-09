@@ -11,8 +11,7 @@
 
 <br/>
 
-<!-- Explorer 16/32 Development Board Image Placeholder -->
-![Explorer 16/32 Development Board](Explorer16_32_DevelopmentBoard_Image.jpg)
+![Explorer 16/32 Development Board](<img width="2169" height="1662" alt="Explorer16_32_DevelopmentBoard_Image" src="https://github.com/user-attachments/assets/387ccda0-bff0-461b-a170-3fe8d200ec9e" />)
 
 </div>
 
@@ -20,7 +19,7 @@
 
 ## 📋 Overview
 
-This repository contains bare-metal firmware developed during an **Embedded Systems Internship at ERAM Power Electronics**, targeting the **Microchip dsPIC33EP512GM710** Digital Signal Controller mounted on the **Explorer 16/32 Development Board**.
+This repository contains firmware developed during an **Embedded Systems Internship at ERAM Power Electronics**, targeting the **Microchip dsPIC33EP512GM710** Digital Signal Controller mounted on the **Explorer 16/32 Development Board**.
 
 The project demonstrates core embedded systems concepts in a structured, production-style BSP (Board Support Package) architecture: **real-time clock tracking**, **ADC sampling**, **GPIO-driven LED/button control**, **Timer3-based interrupt scheduling**, and **PMP-interfaced LCD display output** — all operating in a cooperative, interrupt-driven bare-metal firmware loop.
 
@@ -223,12 +222,7 @@ All ISRs use `__attribute__((__interrupt__, auto_psv))` — the XC16 compiler ma
 
 ### PWM (Observed via Oscilloscope)
 
-> ⚠️ **Note:** The High-Speed PWM module is **not configured in this firmware source**. Complementary PWM waveforms and dead-time were examined as a separate oscilloscope exercise during the internship and are documented in the `oscilloscope/` captures below.
-
-| Capture | Description |
-|---|---|
-| `4 - Complementary PWM Overview.bmp` | Complementary PWM pair — high-side and low-side signals observed |
-| `5 - Dead Time Verification.bmp` | Dead-time insertion between complementary transitions to prevent shoot-through |
+> ⚠️ **Note:** The High-Speed PWM module is **not configured in this firmware source**. Complementary PWM waveforms and dead-time were examined as a separate oscilloscope exercise during the internship and are documented in the `oscilloscope/` captures.
 
 ---
 
@@ -334,51 +328,6 @@ Production → Make and Program Device   (F6)
 - Hold S3 to illuminate LED D4
 
 > 💡 The RTCC is seeded at compile time from `__TIME__`. Rebuild and reflash to update the starting timestamp.
-
----
-
-## 📂 Project Structure
-
-```
-embedded-systems/
-│
-├── README.md
-├── .gitignore
-│
-├── dspic33ep512gm710_pim.x/          # MPLAB X project root
-│   ├── main.c                         # Application entry point & main loop
-│   ├── system.c                       # Config bits, SYS_Initialize(), trap ISRs
-│   ├── io_mapping.h                   # Symbolic LED/button name aliases
-│   ├── Makefile                       # MPLAB X generated build script
-│   │
-│   ├── bsp/                           # Board Support Package
-│   │   ├── adc.c / adc.h             # ADC1 driver — 10-bit potentiometer read
-│   │   ├── buttons.c / buttons.h     # Push-button GPIO input driver
-│   │   ├── lcd.c / lcd.h             # 16x2 LCD driver (PMP, 8-bit mode)
-│   │   ├── lcd_printf.c              # stdout -> LCD write() syscall redirect
-│   │   ├── leds.c / leds.h           # LED GPIO output driver (D3-D10)
-│   │   ├── power.h                   # Power source abstraction (stub macro)
-│   │   ├── print_lcd.h               # PRINT_* macro wrappers over LCD API
-│   │   ├── rtcc.c / rtcc.h           # RTCC hardware driver (BCD/decimal)
-│   │   └── timer_1ms.c / timer_1ms.h # Timer3 1ms tick + callback scheduler
-│   │
-│   └── nbproject/                     # MPLAB X IDE metadata (auto-generated)
-│       ├── configurations.xml
-│       └── project.xml
-│
-├── oscilloscope/                      # Waveform captures (oscilloscope)
-│   ├── 1 - 10 MHz Reference Clock.bmp
-│   ├── 2 - Timer3 vs ADC Overview.bmp
-│   ├── 3 - Timer3 to ADC Delay.bmp
-│   ├── 4 - Complementary PWM Overview.bmp
-│   └── 5 - Dead Time Verification.bmp
-│
-└── docs/                              # Reference documents
-    ├── dsPIC33EPXXXGM3XX6XX7XX Data Sheet.pdf
-    ├── Explorer 1632 Schematics.pdf
-    ├── ITR-Report.docx
-    └── Project Diary.pdf
-```
 
 ---
 
