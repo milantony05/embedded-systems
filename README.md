@@ -9,7 +9,7 @@
 
 <br/>
 
-<img width="512" height="392" alt="Explorer 1632" src="https://github.com/user-attachments/assets/622049fc-eedd-45ec-921a-33b704c45861" />
+<img width="1518" height="1163" alt="Explorer16_32_DevelopmentBoard_Image (1)" src="https://github.com/user-attachments/assets/2d33e698-69c6-42d2-b285-52c00c3a1ae3" />
 
 </div>
 
